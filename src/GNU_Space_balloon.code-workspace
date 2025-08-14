@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"name": "i2c_scanner",
+			"path": "../../../../OneDrive/Documents/PlatformIO/Projects/i2c_scanner"
+		}
+	],
+	"settings": {}
+}
